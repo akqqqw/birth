@@ -1,0 +1,89 @@
+{
+  "photos": [
+    {
+      "file": "photos/first_photo.jpg",
+      "emoji": "♾️",
+      "caption": "Наша первое фото"
+    },
+    {
+      "file": "photos/tryst.jpg",
+      "emoji": "♾️",
+      "caption": "Первое свидание"
+    },
+    {
+      "file": "photos/first.jpg",
+      "emoji": "♾️",
+      "caption": "Та самая прогулка"
+    },
+    {
+      "file": "photos/issue.jpg",
+      "emoji": "♾️",
+      "caption": "Твой выпускной"
+    },
+    {
+      "file": "photos/photo1.jpg",
+      "emoji": "🥰",
+      "caption": "Ты милашка"
+    },
+    {
+      "file": "photos/photo2.jpg",
+      "emoji": "☕",
+      "caption": "Лучшие подружки"
+    },
+    {
+      "file": "photos/photo3.jpg",
+      "emoji": "🌸",
+      "caption": "Ты как всегда прекрасна"
+    },
+    {
+      "file": "photos/birthday.jpg",
+      "emoji": "🎂",
+      "caption": "День рождения рядом с тобой"
+    },
+    {
+      "file": "photos/photo5.jpg",
+      "emoji": "😂",
+      "caption": "Смеёмся до слёз"
+    },
+    {
+      "file": "photos/photo6.jpg",
+      "emoji": "💛",
+      "caption": "Просто мы. Счастье"
+    },
+    {
+      "file": "photos/photo7.jpg",
+      "emoji": "✨",
+      "caption": "Твои глаза"
+    },
+    {
+      "file": "photos/photo8.jpg",
+      "emoji": "🧳",
+      "caption": "Наше маленькое путешествие"
+    },
+    {
+      "file": "photos/photo9.jpg",
+      "emoji": "🌷",
+      "caption": "Твоё настроение"
+    },
+    {
+      "file": "photos/photo10.jpg",
+      "emoji": "🌙",
+      "caption": "Вечер, который я не забуду"
+    },
+    {
+      "file": "photos/photo11.jpg",
+      "emoji": "🎬",
+      "caption": "Выходной вместе"
+    },
+    {
+      "file": "photos/photo12.jpg",
+      "emoji": "💫",
+      "caption": "Любимые моменты"
+    },
+    {
+      "file": "photos/photo13.jpg",
+      "emoji": "♾️",
+      "caption": "Вместе навсегда"
+    }
+  ]
+}
